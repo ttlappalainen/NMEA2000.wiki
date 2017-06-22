@@ -1,3 +1,14 @@
+# 22.06.2017 
+Fixes and cosmetic changes
+
+- Crashed, if ForwardStream was not defined. I accidentaly forgot to comment some debug code.
+
+- Definition of tDeviceInformation changed to fixed sized data so that compiler can not mix them.
+
+- Added debug definitions to avoid first bug.
+
+- Some cosmetic changes and tests.
+
 # 19.06.2017
 Changes due to different revisions of FlexCAN library for Teeansy boards. NOTE! You must update NMEA2000_Teensy library.
 
