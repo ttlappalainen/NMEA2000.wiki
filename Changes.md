@@ -1,3 +1,10 @@
+# 25.06.2017
+Fix and cosmetic changes
+
+- ForwardStream initialization was accidentaly deleted
+
+- Clean code and more debug options.
+
 # 22.06.2017 
 Fixes and cosmetic changes
 
