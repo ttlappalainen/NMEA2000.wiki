@@ -1,3 +1,16 @@
+# 29.07.2017
+Fixes and new features
+
+- Fixed setting device instances on N2kGroupFunctionDefaultHandlers
+
+- Fixed wind PGN 130306 output with reserved field.
+
+- New abstract class tNEMA2000:tMsgHandler and functions AttachMsgHandler/DetachMsgHandler. With these you can have multiple handlers. It also allow PGN specific handlers. See how it has been used on example DeviceAnalyzer. Other simple example is under construction.
+  
+- New class tN2kDeviceList. See more on library reference and on example DeviceAnalyzer.
+
+- Improved message type checking. This will be done for every message, so speed in important. For Arduino Mega average test time was dropped from about 90 us to 9 us and for Teensy from 3.5 us to 0.9 us.
+
 # 25.06.2017
 Fix and cosmetic changes
 
