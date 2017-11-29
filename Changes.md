@@ -1,3 +1,21 @@
+# 29.11.2017
+
+- Added PGN 128000 Leeway to N2kMessages.h/.cpp
+
+- Fix: Spelling WaterRefereced -> WaterReferenced on N2kMessages.h/.cpp
+
+# 27.11.2017
+
+- Fix some build errors due to missing include statements (did not affect Arduino, only other platforms)
+
+# 14.11.2017
+
+- Fix: Default responces to Complex Group Function.
+
+# 09.11.2017
+
+- Added library.json, thanks for ronzeiller.
+
 # 31.10.2017
 
 - Fix: fill unused chars on fastpacket messages with 0xff
